@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Main container styling */
+.main-container {
+  max-width: 90%;
+  margin: 40px auto;
+  overflow-x: hidden;
+}
+
+/* Top bar (title input and button) */
+.top-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+@media (min-width: 600px) {
+  .top-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* Title input styling */
+.title-input {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.title-input:focus {
+  border-color: #4caf50;
+  outline: none;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+/* Button styling */
+.paste-btn {
+  padding: 12px 24px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.paste-btn:hover {
+  background-color: #1e4dd9;
+}
+
+/* Editor container box */
+.editor-container {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #fefefe;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* Header with copy icon and dots */
+.editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background-color: #f2f2f2;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.editor-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.red {
+  background-color: #ff5f56;
+}
+.yellow {
+  background-color: #ffbd2e;
+}
+.green {
+  background-color: #27c93f;
+}
+
+/* Copy button */
+.copy-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  transition: transform 0.2s;
+}
+
+.copy-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Separator below editor header */
+.editor-separator {
+  height: 1px;
+  background-color: #ddd;
+}
+
+/* Textarea (editor box) */
+.editor-box {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  line-height: 1.6;
+  border: none;
+  resize: none; /* disable resize */
+  min-height: 200px;
+  background-color: #ffffff;
+  color: #333;
+  outline: none;
+  overflow: hidden; /* hide scrollbar */
+  transition: background-color 0.3s;
+}
+
+.editor-box:focus {
+  background-color: #f9f9f9;
+}

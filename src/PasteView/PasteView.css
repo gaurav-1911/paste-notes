@@ -1,0 +1,85 @@
+/* Container and Layout */
+.paste-view-container {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.paste-view-wrapper {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Header */
+.paste-view-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.paste-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.paste-date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Content */
+.paste-content pre {
+  background-color: #f1f1f1;
+  padding: 1rem;
+  border-radius: 8px;
+  font-family: "Fira Code", monospace;
+  font-size: 0.95rem;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Footer */
+.paste-view-footer {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #e4e4e4;
+  color: #333;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #d2d2d2;
+}
+
+/* Error Message */
+.error-message {
+  color: #d32f2f;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
